@@ -213,5 +213,7 @@
   "perm.mod.forms.review": "Review submissions",
   "perm.mod.forms.review.hint": "Changing the status and answering the author.",
   "perm.mod.forms.write": "Build forms",
-  "perm.mod.forms.write.hint": "Creating forms, fields, rules and intake settings."
+  "perm.mod.forms.write.hint": "Creating forms, fields, rules and intake settings.",
+  "mod.forms.preset": "Preset",
+  "mod.forms.not_found": "Form not found"
 }

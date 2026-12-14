@@ -8,8 +8,8 @@
     "ru": "Пример модуля: заметки, событие оплаты, настройка приветствия",
     "en": "Example module"
   },
-  "version": "1.0.0",
-  "unicoreApi": "^1.7.0",
+  "version": "1.1.0",
+  "unicoreApi": "^1.17.0",
   "author": "UnicoreCMS",
   "license": "MIT",
   "server": "./server/index.js",

@@ -213,5 +213,7 @@
   "perm.mod.forms.review": "Разбирать заявки",
   "perm.mod.forms.review.hint": "Смена статуса и ответ автору заявки.",
   "perm.mod.forms.write": "Собирать формы",
-  "perm.mod.forms.write.hint": "Создание форм, поля, правила и настройки приёма."
+  "perm.mod.forms.write.hint": "Создание форм, поля, правила и настройки приёма.",
+  "mod.forms.preset": "Заготовка",
+  "mod.forms.not_found": "Форма не найдена"
 }

@@ -8,8 +8,8 @@
     "ru": "Формы на сайте: заявки в команду, обратная связь, жалобы — из заготовки или с нуля",
     "en": "Site forms: staff applications, feedback, reports — from a preset or from scratch"
   },
-  "version": "1.2.0",
-  "unicoreApi": "^1.7.0",
+  "version": "1.3.0",
+  "unicoreApi": "^1.17.0",
   "author": "UnicoreCMS",
   "license": "MIT",
   "server": "./server/index.js",

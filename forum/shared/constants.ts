@@ -3,6 +3,10 @@ export const NODE_TITLE_MAX_LENGTH = 120
 export const NODE_DESCRIPTION_MAX_LENGTH = 500
 export const NODE_ICON_MAX_LENGTH = 64
 export const NODE_DEPTH_MAX = 6
+export const NODE_SLUG_PATTERN = /^[a-z0-9][a-z0-9-]*$/
+export const NODE_PERMISSION_MAX_LENGTH = 64
+export const NODE_POSITION_DEFAULT = 100
+export const NODE_POSITION_MAX = 1000
 
 export const TOPIC_TITLE_MIN_LENGTH = 3
 export const TOPIC_TITLE_MAX_LENGTH = 160

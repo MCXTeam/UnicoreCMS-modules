@@ -48,10 +48,20 @@ export const LEGACY_NEW_STATUS = 'new'
 
 export const DEFAULT_SUBMISSION_STATUS = 'review'
 
-export const SUBMISSION_STATUSES = [
-  { value: 'review', label: 'mod.forms.status_review', severity: 'warn', icon: 'pi pi-eye' },
-  { value: 'accepted', label: 'mod.forms.status_accepted', severity: 'success', icon: 'pi pi-check' },
-  { value: 'rejected', label: 'mod.forms.status_rejected', severity: 'danger', icon: 'pi pi-times' },
+export type SubmissionTone = 'wait' | 'done' | 'error'
+
+export interface SubmissionStatus {
+  value: string
+  label: string
+  severity: string
+  tone: SubmissionTone
+  icon: string
+}
+
+export const SUBMISSION_STATUSES: SubmissionStatus[] = [
+  { value: 'review', label: 'mod.forms.status_review', severity: 'warn', tone: 'wait', icon: 'pi pi-eye' },
+  { value: 'accepted', label: 'mod.forms.status_accepted', severity: 'success', tone: 'done', icon: 'pi pi-check' },
+  { value: 'rejected', label: 'mod.forms.status_rejected', severity: 'danger', tone: 'error', icon: 'pi pi-times' },
 ]
 
 export const submissionStatus = (value: string) => SUBMISSION_STATUSES.find((item) => item.value === value) || SUBMISSION_STATUSES[0]

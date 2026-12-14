@@ -2,11 +2,11 @@ import { ArrayMaxSize, IsArray, IsBoolean, IsDefined, IsInt, IsOptional, IsStrin
 import {
   NODE_DESCRIPTION_MAX_LENGTH,
   NODE_ICON_MAX_LENGTH,
+  NODE_PERMISSION_MAX_LENGTH,
+  NODE_SLUG_PATTERN,
   NODE_SLUG_MAX_LENGTH,
   NODE_TITLE_MAX_LENGTH,
 } from '../../shared/constants'
-
-const SLUG_PATTERN = /^[a-z0-9][a-z0-9-]*$/
 
 const ROLES_MAX = 30
 
@@ -14,7 +14,7 @@ export class NodeInput {
   @IsDefined()
   @IsString()
   @MaxLength(NODE_SLUG_MAX_LENGTH)
-  @Matches(SLUG_PATTERN)
+  @Matches(NODE_SLUG_PATTERN)
   slug: string
 
   @IsDefined()
@@ -52,12 +52,12 @@ export class NodeInput {
 
   @IsOptional()
   @IsString()
-  @MaxLength(64)
+  @MaxLength(NODE_PERMISSION_MAX_LENGTH)
   read_permission?: string
 
   @IsOptional()
   @IsString()
-  @MaxLength(64)
+  @MaxLength(NODE_PERMISSION_MAX_LENGTH)
   write_permission?: string
 
   @IsOptional()
