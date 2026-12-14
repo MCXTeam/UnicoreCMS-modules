@@ -33,6 +33,8 @@ var NODE_TITLE_MAX_LENGTH = 120;
 var NODE_DESCRIPTION_MAX_LENGTH = 500;
 var NODE_ICON_MAX_LENGTH = 64;
 var NODE_DEPTH_MAX = 6;
+var NODE_SLUG_PATTERN = /^[a-z0-9][a-z0-9-]*$/;
+var NODE_PERMISSION_MAX_LENGTH = 64;
 var TOPIC_TITLE_MIN_LENGTH = 3;
 var TOPIC_TITLE_MAX_LENGTH = 160;
 var POST_CONTENT_MIN_LENGTH = 2;
@@ -877,7 +879,6 @@ function _ts_metadata7(metadataKey, metadataValue) {
   }
 }
 __name(_ts_metadata7, "_ts_metadata");
-var SLUG_PATTERN = /^[a-z0-9][a-z0-9-]*$/;
 var ROLES_MAX = 30;
 var _NodeInput = class _NodeInput {
   constructor() {
@@ -900,7 +901,7 @@ _ts_decorate7([
   (0, import_class_validator.IsDefined)(),
   (0, import_class_validator.IsString)(),
   (0, import_class_validator.MaxLength)(NODE_SLUG_MAX_LENGTH),
-  (0, import_class_validator.Matches)(SLUG_PATTERN),
+  (0, import_class_validator.Matches)(NODE_SLUG_PATTERN),
   _ts_metadata7("design:type", String)
 ], NodeInput.prototype, "slug", void 0);
 _ts_decorate7([
@@ -946,13 +947,13 @@ _ts_decorate7([
 _ts_decorate7([
   (0, import_class_validator.IsOptional)(),
   (0, import_class_validator.IsString)(),
-  (0, import_class_validator.MaxLength)(64),
+  (0, import_class_validator.MaxLength)(NODE_PERMISSION_MAX_LENGTH),
   _ts_metadata7("design:type", String)
 ], NodeInput.prototype, "read_permission", void 0);
 _ts_decorate7([
   (0, import_class_validator.IsOptional)(),
   (0, import_class_validator.IsString)(),
-  (0, import_class_validator.MaxLength)(64),
+  (0, import_class_validator.MaxLength)(NODE_PERMISSION_MAX_LENGTH),
   _ts_metadata7("design:type", String)
 ], NodeInput.prototype, "write_permission", void 0);
 _ts_decorate7([
@@ -2662,11 +2663,13 @@ var ru_default = {
   "mod.forum.admin_node_new": "\u041D\u043E\u0432\u044B\u0439 \u0440\u0430\u0437\u0434\u0435\u043B",
   "mod.forum.admin_nodes": "\u0420\u0430\u0437\u0434\u0435\u043B\u044B \u0444\u043E\u0440\u0443\u043C\u0430",
   "mod.forum.admin_parent": "\u0420\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439 \u0440\u0430\u0437\u0434\u0435\u043B",
+  "mod.forum.admin_parent_root": "\u041A\u043E\u0440\u043D\u0435\u0432\u043E\u0439 \u0440\u0430\u0437\u0434\u0435\u043B",
   "mod.forum.admin_permission_hint": "\u041F\u0443\u0441\u0442\u043E \u2014 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E \u0432\u0441\u0435\u043C, \u0443 \u043A\u043E\u0433\u043E \u0435\u0441\u0442\u044C \u043E\u0431\u0449\u0435\u0435 \u043F\u0440\u0430\u0432\u043E \u0444\u043E\u0440\u0443\u043C\u0430.",
   "mod.forum.admin_position": "\u041F\u043E\u0440\u044F\u0434\u043E\u043A",
   "mod.forum.admin_read_permission": "\u041F\u0440\u0430\u0432\u043E \u043D\u0430 \u0447\u0442\u0435\u043D\u0438\u0435",
   "mod.forum.admin_removed": "\u0420\u0430\u0437\u0434\u0435\u043B \u0443\u0434\u0430\u043B\u0451\u043D",
   "mod.forum.admin_saved": "\u0420\u0430\u0437\u0434\u0435\u043B \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D",
+  "mod.forum.admin_section_access": "\u0414\u043E\u0441\u0442\u0443\u043F",
   "mod.forum.admin_slug": "\u0410\u0434\u0440\u0435\u0441",
   "mod.forum.admin_slug_hint": "\u041B\u0430\u0442\u0438\u043D\u0438\u0446\u0430, \u0446\u0438\u0444\u0440\u044B \u0438 \u0434\u0435\u0444\u0438\u0441: \u043F\u043E \u044D\u0442\u043E\u043C\u0443 \u0430\u0434\u0440\u0435\u0441\u0443 \u0440\u0430\u0437\u0434\u0435\u043B \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F \u043D\u0430 \u0441\u0430\u0439\u0442\u0435.",
   "mod.forum.admin_state": "\u0421\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u0435",
@@ -2782,11 +2785,13 @@ var en_default = {
   "mod.forum.admin_node_new": "New section",
   "mod.forum.admin_nodes": "Forum sections",
   "mod.forum.admin_parent": "Parent section",
+  "mod.forum.admin_parent_root": "Top level",
   "mod.forum.admin_permission_hint": "Empty means anyone holding the general forum permission.",
   "mod.forum.admin_position": "Order",
   "mod.forum.admin_read_permission": "Read permission",
   "mod.forum.admin_removed": "Section removed",
   "mod.forum.admin_saved": "Section saved",
+  "mod.forum.admin_section_access": "Access",
   "mod.forum.admin_slug": "Address",
   "mod.forum.admin_slug_hint": "Latin letters, digits and dashes: the section opens at this address.",
   "mod.forum.admin_state": "State",

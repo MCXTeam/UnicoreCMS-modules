@@ -633,18 +633,21 @@ var SUBMISSION_STATUSES = [
     value: "review",
     label: "mod.forms.status_review",
     severity: "warn",
+    tone: "wait",
     icon: "pi pi-eye"
   },
   {
     value: "accepted",
     label: "mod.forms.status_accepted",
     severity: "success",
+    tone: "done",
     icon: "pi pi-check"
   },
   {
     value: "rejected",
     label: "mod.forms.status_rejected",
     severity: "danger",
+    tone: "error",
     icon: "pi pi-times"
   }
 ];
@@ -3057,7 +3060,9 @@ var ru_default = {
   "perm.mod.forms.review": "\u0420\u0430\u0437\u0431\u0438\u0440\u0430\u0442\u044C \u0437\u0430\u044F\u0432\u043A\u0438",
   "perm.mod.forms.review.hint": "\u0421\u043C\u0435\u043D\u0430 \u0441\u0442\u0430\u0442\u0443\u0441\u0430 \u0438 \u043E\u0442\u0432\u0435\u0442 \u0430\u0432\u0442\u043E\u0440\u0443 \u0437\u0430\u044F\u0432\u043A\u0438.",
   "perm.mod.forms.write": "\u0421\u043E\u0431\u0438\u0440\u0430\u0442\u044C \u0444\u043E\u0440\u043C\u044B",
-  "perm.mod.forms.write.hint": "\u0421\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0444\u043E\u0440\u043C, \u043F\u043E\u043B\u044F, \u043F\u0440\u0430\u0432\u0438\u043B\u0430 \u0438 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u043F\u0440\u0438\u0451\u043C\u0430."
+  "perm.mod.forms.write.hint": "\u0421\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0444\u043E\u0440\u043C, \u043F\u043E\u043B\u044F, \u043F\u0440\u0430\u0432\u0438\u043B\u0430 \u0438 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u043F\u0440\u0438\u0451\u043C\u0430.",
+  "mod.forms.preset": "\u0417\u0430\u0433\u043E\u0442\u043E\u0432\u043A\u0430",
+  "mod.forms.not_found": "\u0424\u043E\u0440\u043C\u0430 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430"
 };
 
 // locales/en.json
@@ -3276,7 +3281,9 @@ var en_default = {
   "perm.mod.forms.review": "Review submissions",
   "perm.mod.forms.review.hint": "Changing the status and answering the author.",
   "perm.mod.forms.write": "Build forms",
-  "perm.mod.forms.write.hint": "Creating forms, fields, rules and intake settings."
+  "perm.mod.forms.write.hint": "Creating forms, fields, rules and intake settings.",
+  "mod.forms.preset": "Preset",
+  "mod.forms.not_found": "Form not found"
 };
 
 // server-src/index.ts
